@@ -1,21 +1,144 @@
 <!doctype html>
-<html lang="el"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#05060F"><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; style-src &#x27;self&#x27;; script-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; img-src &#x27;self&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;;"><title>FuturoForge · Σύντομα</title><link rel="icon" href="/assets/icon.svg?v=neutral-1" type="image/svg+xml"><link rel="stylesheet" href="/space.css?v=1"></head>
+<html lang="el"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#05060F"><meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; style-src &#x27;self&#x27;; script-src &#x27;self&#x27;; manifest-src &#x27;self&#x27;; img-src &#x27;self&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;;"><title>FuturoForge · Βοηθοί AI και λογισμικό για την επιχείρησή σου</title><meta name="description" content="Βοηθοί τεχνητής νοημοσύνης και λογισμικό για εστιατόρια, ηλεκτρονικά καταστήματα και επιχειρήσεις που θέλουν να τις βρίσκουν στη Google. Δωρεάν πρώτος έλεγχος."><link rel="icon" href="/assets/icon.svg?v=neutral-1" type="image/svg+xml"><link rel="canonical" href="https://futuroforge.com/" />
+<link rel="alternate" hreflang="el" href="https://futuroforge.com/">
+<link rel="alternate" hreflang="en" href="https://futuroforge.com/en/">
+<link rel="alternate" hreflang="de" href="https://futuroforge.com/de/">
+<link rel="alternate" hreflang="fr" href="https://futuroforge.com/fr/">
+<link rel="alternate" hreflang="es" href="https://futuroforge.com/es/">
+<link rel="alternate" hreflang="it" href="https://futuroforge.com/it/">
+<link rel="alternate" hreflang="x-default" href="https://futuroforge.com/"><link rel="manifest" href="manifest.json" /><link rel="stylesheet" href="/space.css?v=1"></head>
 <body>
 <canvas id="stars" aria-hidden="true"></canvas>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/"><i></i>FuturoForge</a>
+    <div class="navr">
+      <nav class="links" aria-label="Κύριο μενού"><a href="#missions">Υπηρεσίες</a><a href="#call">Ο βοηθός</a><a href="#apps">Εφαρμογές</a></nav>
+      <details class="lang"><summary aria-label="Γλώσσα">◎ Ελληνικά</summary><div><a lang="el" hreflang="el" href="/" aria-current="page">Ελληνικά</a><a lang="en" hreflang="en" href="/en/">English</a><a lang="de" hreflang="de" href="/de/">Deutsch</a><a lang="fr" hreflang="fr" href="/fr/">Français</a><a lang="es" hreflang="es" href="/es/">Español</a><a lang="it" hreflang="it" href="/it/">Italiano</a></div></details>
+      <a class="btn btn-main btn-sm" href="#missions">Δες τις υπηρεσίες</a>
+    </div>
+  </div>
+</header>
+
 <main id="top">
-  <section>
+  <div class="wrap hero">
+    <div class="txt">
+      <span class="tag">Κέντρο ελέγχου αποστολών</span>
+      <h1 class="mt">Βάζουμε την επιχείρησή σου <em>σε τροχιά.</em></h1>
+      <p class="lead">Βοηθοί τεχνητής νοημοσύνης και λογισμικό για εστιατόρια, ηλεκτρονικά καταστήματα και όποιον θέλει να τον βρίσκουν στη Google. Εσύ ορίζεις τον προορισμό, εμείς οδηγούμε το σκάφος.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="#missions">Δες τις αποστολές</a>
+        <a class="btn btn-ghost" href="#call">Δες πώς μιλάει ο βοηθός</a>
+      </div>
+      <div class="stats">
+        <div><b>24/7</b><span>απαντά ο βοηθός</span></div>
+        <div><b>3</b><span>έτοιμες αποστολές</span></div>
+        <div><b>0 €</b><span>ο πρώτος έλεγχος</span></div>
+      </div>
+    </div>
+    <div class="orbit" role="img" aria-label="Πλανήτης με τρεις δορυφόρους: Google, Κρατήσεις, E-shop">
+      <svg viewBox="0 0 560 560">
+        <defs>
+          <radialGradient id="pl" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#E9FBFF"/><stop offset=".25" stop-color="#85CED1"/><stop offset=".62" stop-color="#5B4BD6"/><stop offset="1" stop-color="#120F3A"/></radialGradient>
+          <radialGradient id="halo"><stop offset=".55" stop-color="#8B7CFF" stop-opacity=".55"/><stop offset="1" stop-color="#8B7CFF" stop-opacity="0"/></radialGradient>
+          <linearGradient id="ring" x1="0" x2="1"><stop offset="0" stop-color="#FFB648" stop-opacity="0"/><stop offset=".5" stop-color="#FFB648"/><stop offset="1" stop-color="#FFB648" stop-opacity="0"/></linearGradient>
+        </defs>
+        <circle class="glow" cx="280" cy="280" r="190" fill="url(#halo)"/>
+        <circle cx="280" cy="280" r="250" fill="none" stroke="#8B7CFF" stroke-opacity=".25" stroke-dasharray="2 8"/>
+        <circle cx="280" cy="280" r="200" fill="none" stroke="#85CED1" stroke-opacity=".22" stroke-dasharray="2 8"/>
+        <circle cx="280" cy="280" r="150" fill="none" stroke="#FFB648" stroke-opacity=".22" stroke-dasharray="2 8"/>
+        <circle cx="280" cy="280" r="112" fill="url(#pl)"/>
+        <path d="M190 250 C230 230 300 236 372 262" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="10" stroke-linecap="round"/>
+        <path d="M200 312 C250 300 320 302 362 318" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="7" stroke-linecap="round"/>
+        <ellipse cx="280" cy="286" rx="168" ry="30" fill="none" stroke="url(#ring)" stroke-width="3" transform="rotate(-14 280 286)"/>
+        <text x="280" y="288" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="22" fill="#05060F">ΕΣΥ</text>
+        <g class="sat"><g transform="translate(530 280)"><g class="counter"><circle r="34" fill="#0B0D1F" stroke="#8B7CFF" stroke-width="2"/><text y="5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#EEF1FF">Google</text></g></g></g>
+        <g class="sat sat2"><g transform="translate(280 80)"><g class="counter c2"><circle r="34" fill="#0B0D1F" stroke="#85CED1" stroke-width="2"/><text y="5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#EEF1FF">Κρατήσεις</text></g></g></g>
+        <g class="sat sat3"><g transform="translate(130 280)"><g class="counter c3"><circle r="30" fill="#0B0D1F" stroke="#FFB648" stroke-width="2"/><text y="5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#EEF1FF">E-shop</text></g></g></g>
+      </svg>
+    </div>
+  </div>
+
+  <section id="missions">
     <div class="wrap">
-      <div class="launch">
-        <span class="tag">FuturoForge</span>
-        <h2 class="mt14">Ετοιμάζουμε κάτι καινούργιο.</h2>
-        <p>Η σελίδα μας ανανεώνεται. Επιστρέφουμε σύντομα.</p>
-        <span class="mail">info@futuroforge.com</span>
+      <div class="head">
+        <h2>Τρεις αποστολές. Ξεκινάς δωρεάν.</h2>
+        <p>Πρώτα βλέπουμε δωρεάν τι χρειάζεσαι. Μετά παίρνεις καθαρή προσφορά σε 24 ώρες, προσαρμοσμένη στη δουλειά σου.</p>
+      </div>
+      <div class="missions">
+        <article class="m m1">
+          <span class="n">ΑΠΟΣΤΟΛΗ 01</span>
+          <h3>Έλεγχος ορατότητας στη Google</h3>
+          <p>Μαθαίνεις πώς σε βρίσκουν οι πελάτες και τι σε κρατάει πίσω.</p>
+          <ul><li>Αναφορά με θέσεις και λέξεις-κλειδιά</li><li>10 διορθώσεις με σειρά προτεραιότητας</li><li>Ξεχωρίζουμε φυσικά αποτελέσματα από διαφημίσεις</li></ul>
+          <div class="price"><b>Δωρεάν</b><span>πρώτος έλεγχος · χωρίς υποχρέωση</span></div>
+
+        </article>
+        <article class="m m2">
+          <span class="n">ΑΠΟΣΤΟΛΗ 02</span>
+          <h3>Βοηθός κρατήσεων για εστιατόρια</h3>
+          <p>Ο βοηθός παίρνει κρατήσεις και κανονίζει τα τραπέζια, ακόμα κι όταν είσαι στην κουζίνα.</p>
+          <ul><li>Κρατήσεις από site, Google και μήνυμα</li><li>Χάρτης τραπεζιών σε πραγματικό χρόνο</li><li>Υπενθυμίσεις για λιγότερα «δεν ήρθε»</li></ul>
+          <div class="price"><b>Προσφορά</b><span>σε 24 ώρες · δωρεάν παρουσίαση</span></div>
+
+        </article>
+        <article class="m m3">
+          <span class="n">ΑΠΟΣΤΟΛΗ 03</span>
+          <h3>Βοηθός για ηλεκτρονικό κατάστημα</h3>
+          <p>Απαντά για προϊόντα, μεγέθη και παραγγελίες, μέρα και νύχτα.</p>
+          <ul><li>Μαθαίνει τον κατάλογό σου</li><li>Περνάει σε άνθρωπο ό,τι είναι δύσκολο</li><li>Μιλάει ελληνικά και αγγλικά</li></ul>
+          <div class="price"><b>Προσφορά</b><span>σε 24 ώρες · δωρεάν παρουσίαση</span></div>
+
+        </article>
       </div>
     </div>
   </section>
+
+  <section id="call">
+    <div class="wrap">
+      <div class="head">
+        <h2>Δες πώς μιλάει ο βοηθός.</h2>
+        <p>Ένα παράδειγμα συζήτησης με πελάτη. Και πάντα με δικλίδα ασφαλείας.</p>
+      </div>
+      <div class="call">
+        <div class="panel">
+          <h3>Παράδειγμα συζήτησης</h3>
+          <div class="chat" id="chat" aria-live="polite"></div>
+          <div class="callrow">
+            <button class="btn btn-main" id="go" type="button">Παίξε το παράδειγμα</button>
+            <div class="wave" id="wave" hidden><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Δικλίδα ασφαλείας</h3>
+          <p>Τι κάνει και τι δεν κάνει ποτέ ο βοηθός:</p>
+          <ul class="guard">
+            <li><span class="ic">1</span><div><b>Δεν δεσμεύει χωρίς άνθρωπο</b><span>Τιμές, εκπτώσεις και ειδικές κρατήσεις περνούν πρώτα από έγκριση της επιχείρησης.</span></div></li>
+            <li><span class="ic">2</span><div><b>Δεν ζητά κάρτες ή κωδικούς</b><span>Ποτέ στοιχεία πληρωμής ή κωδικούς μέσα στη συζήτηση.</span></div></li>
+            <li><span class="ic">3</span><div><b>«Θέλω άνθρωπο» όποτε θες</b><span>Με μία φράση η συζήτηση πάει σε πραγματικό άνθρωπο.</span></div></li>
+            <li><span class="ic">4</span><div><b>Λέει ότι είναι βοηθός AI</b><span>Από την πρώτη πρόταση, χωρίς να υποδύεται άνθρωπο.</span></div></li>
+            <li><span class="ic">5</span><div><b>Όριο και καταγραφή</b><span>Όριο μηνυμάτων ανά επισκέπτη και ιστορικό για έλεγχο από την επιχείρηση.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apps" aria-labelledby="apps-title">
+    <div class="wrap">
+      <div class="appcard">
+        <div><span class="tag">Δωρεάν εργαλείο στο web</span><h3 id="apps-title">Θερμίδες στο πιάτο</h3><p>Δωρεάν υπολογιστής θερμίδων μερίδας. Δες πώς λειτουργεί.</p></div>
+        <a class="btn btn-ghost" href="/apps/calories-on-your-plate/">Δες την εφαρμογή</a>
+      </div>
+    </div>
+  </section>
+
+
 </main>
+
 <footer>
-  <div class="wrap"><span>© FuturoForge</span><span><a href="/provider/#el">Στοιχεία παρόχου</a></span></div>
+  <div class="wrap"><span>© FuturoForge · Λογισμικό και βοηθοί AI</span><span><a href="/provider/#el">Στοιχεία παρόχου</a></span></div>
 </footer>
-<script src="/space-stars.js?v=1"></script>
+<script src="/space.js?v=1"></script>
 </body></html>
