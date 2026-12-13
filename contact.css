@@ -1,0 +1,11 @@
+#contact{scroll-margin-top:84px}
+.ff-contact{display:grid;gap:12px;max-width:740px}
+.ff-contact label{font-weight:700}
+.ff-contact p{margin:0;color:var(--mute)}
+.ff-contact textarea{min-width:0;width:100%;min-height:130px;resize:vertical;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;padding:12px}
+.ff-contact textarea:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.ff-contact-actions{display:flex;flex-wrap:wrap;gap:10px}
+#contact-dictate[hidden]{display:none}
+.ff-contact-actions .btn{max-width:100%;white-space:normal;text-align:center}
+@media(max-width:500px){.ff-contact-actions .btn{width:100%;min-height:50px}}
+ .ff-missions-contact{margin:20px 0 0}

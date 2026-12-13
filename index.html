@@ -6,7 +6,7 @@
 <link rel="alternate" hreflang="fr" href="https://futuroforge.com/fr/">
 <link rel="alternate" hreflang="es" href="https://futuroforge.com/es/">
 <link rel="alternate" hreflang="it" href="https://futuroforge.com/it/">
-<link rel="alternate" hreflang="x-default" href="https://futuroforge.com/"><link rel="manifest" href="manifest.json" /><link rel="stylesheet" href="/space.css?v=1">  <meta property="og:type" content="website">
+<link rel="alternate" hreflang="x-default" href="https://futuroforge.com/"><link rel="manifest" href="manifest.json" /><link rel="stylesheet" href="/space.css?v=1"><link rel="stylesheet" href="/contact.css?v=1">  <meta property="og:type" content="website">
   <meta property="og:site_name" content="FuturoForge">
   <meta property="og:title" content="FuturoForge · Βοηθοί AI και λογισμικό για την επιχείρησή σου">
   <meta property="og:description" content="Βοηθοί τεχνητής νοημοσύνης και λογισμικό για εστιατόρια, ηλεκτρονικά καταστήματα και επιχειρήσεις που θέλουν να τις βρίσκουν στη Google. Δωρεάν πρώτος έλεγχος.">
@@ -35,8 +35,8 @@
   <div class="wrap nav">
     <a class="logo" href="/"><i></i>FuturoForge</a>
     <div class="navr">
-      <nav class="links" aria-label="Κύριο μενού"><a href="#missions">Υπηρεσίες</a><a href="#call">Ο βοηθός</a></nav>
-      <details class="lang"><summary>☰ Μενού</summary><div><a href="/provider/#el" lang="en">Provider details</a><hr aria-hidden="true"><a lang="el" hreflang="el" href="/" aria-current="page">Ελληνικά</a><a lang="en" hreflang="en" href="/en/">English</a><a lang="de" hreflang="de" href="/de/">Deutsch</a><a lang="fr" hreflang="fr" href="/fr/">Français</a><a lang="es" hreflang="es" href="/es/">Español</a><a lang="it" hreflang="it" href="/it/">Italiano</a></div></details>
+      <nav class="links" aria-label="Κύριο μενού"><a href="#missions">Υπηρεσίες</a><a href="#call">Ο βοηθός</a><a href="#contact">Επικοινωνία</a></nav>
+      <details class="lang"><summary>☰ Μενού</summary><div><a href="#contact">Επικοινωνία</a><a href="/provider/#el" lang="en">Provider details</a><hr aria-hidden="true"><a lang="el" hreflang="el" href="/" aria-current="page">Ελληνικά</a><a lang="en" hreflang="en" href="/en/">English</a><a lang="de" hreflang="de" href="/de/">Deutsch</a><a lang="fr" hreflang="fr" href="/fr/">Français</a><a lang="es" hreflang="es" href="/es/">Español</a><a lang="it" hreflang="it" href="/it/">Italiano</a></div></details>
       <a class="btn btn-main btn-sm" href="#missions">Δες τις υπηρεσίες</a>
     </div>
   </div>
@@ -113,6 +113,27 @@
 
         </article>
       </div>
+      <p class="ff-missions-contact"><a class="btn btn-ghost" href="#contact">Στείλε μας μήνυμα</a></p>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="contact-title">Πες μας τι χρειάζεσαι.</h2>
+        <p>Γράψε μας για την επιχείρησή σου και τι θα ήθελες να οργανώσεις ή να βελτιώσεις.</p>
+      </div>
+      <div class="panel ff-contact">
+        <label for="contact-message">Το μήνυμά σου</label>
+        <p id="contact-dictation">Στο κινητό μπορείς να πατήσεις το μικρόφωνο του πληκτρολογίου για υπαγόρευση. Έλεγξε το κείμενο εδώ πριν το στείλεις. Η φόρμα δεν καταγράφει ούτε ανεβάζει ήχο.</p>
+        <textarea id="contact-message" rows="5" maxlength="400" aria-describedby="contact-dictation contact-send-note" placeholder="Π.χ. Θέλω βοήθεια με τις κρατήσεις του εστιατορίου μου."></textarea>
+        <div class="callrow ff-contact-actions">
+          <button type="button" class="btn btn-ghost" id="contact-dictate" hidden>Υπαγόρευση από το πληκτρολόγιο</button>
+          <a class="btn btn-main" id="contact-email" href="mailto:info@futuroforge.com">Άνοιξε το email</a>
+        </div>
+        <p id="contact-send-note">Το κουμπί ανοίγει προσχέδιο προς το <a href="mailto:info@futuroforge.com">info@futuroforge.com</a>. Για να σταλεί, πάτησε «Αποστολή» στην εφαρμογή email. Μην συμπεριλάβεις κωδικούς ή στοιχεία πληρωμής.</p>
+        <noscript><p>Χωρίς JavaScript, αντέγραψε το κείμενό σου στο email.</p></noscript>
+      </div>
     </div>
   </section>
 
@@ -154,5 +175,5 @@
 <footer>
   <div class="wrap"><span>© FuturoForge · Λογισμικό και βοηθοί AI</span></div>
 </footer>
-<script src="/space.js?v=1"></script>
+<script src="/space.js?v=1"></script><script src="/contact.js?v=1" defer></script>
 </body></html>
