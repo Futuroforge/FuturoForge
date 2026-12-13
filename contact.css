@@ -9,3 +9,6 @@
 .ff-contact-actions .btn{max-width:100%;white-space:normal;text-align:center}
 @media(max-width:500px){.ff-contact-actions .btn{width:100%;min-height:50px}}
  .ff-missions-contact{margin:20px 0 0}
+
+#provider-footer-link{font-size:.8125rem;color:#a8adc2;text-decoration:underline;text-underline-offset:.18em;margin:0;padding:4px 0}
+#provider-footer-link:focus-visible{outline:2px solid currentColor;outline-offset:3px}
